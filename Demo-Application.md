@@ -1,12 +1,7 @@
-# Fabiko Demo Application
+If you'd like to see what the Fabiko library does, then a [YouTube demonstration video](https://www.youtube.com/watch?v=D9-V66m9DVI) from the **original** Caliko library is available.
 
-If you'd like to see what the Fabiko library does, then a YouTube demonstration video is available of the original
-Caliko library:
-https://www.youtube.com/watch?v=D9-V66m9DVI
-
-If you'd like to experiment with the demo yourself then you can either download a pre-compiled release
-from https://github.com/Elenterius/Fabiko/releases or you can use git to clone the Fabiko repository
-at https://github.com/Elenterius/Fabiko and run/build/install the application via **gradle**.
+If you'd like to experiment with the demo yourself then you can either download a [release](https://github.com/Elenterius/Fabiko/releases) 
+or you can use git to clone the repository and run/build/install the application via **gradle**.
 
 ### Requirements
 
