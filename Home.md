@@ -8,7 +8,7 @@ The wiki is based on the [Caliko User Guide](https://github.com/FedUni/caliko/bl
 
 ### [[Joints And Restrictions]]
 
-### [[Solving IK Chains.md]]
+### [[Solving IK Chains]]
 
 [//]: # (You can watch a short video outlining the setup and functionality of the original Caliko library)
 
