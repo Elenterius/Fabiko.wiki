@@ -7,7 +7,7 @@ or you can use git to clone the repository and run/build/install the application
 
 - Linux, FreeBSD, macOS or Windows
 - OpenGL 3.3 or newer
-- Java 17 or newer
+- Java 21 or newer
 
 ### Gradle
 
