@@ -1,6 +1,9 @@
-If you'd like to see what the Fabiko library does, then a [YouTube demonstration video](https://www.youtube.com/watch?v=D9-V66m9DVI) from the **original** Caliko library is available.
+If you'd like to see what the Fabiko library does, then
+a [YouTube demonstration video](https://www.youtube.com/watch?v=D9-V66m9DVI) from the **original** Caliko library is
+available.
 
-If you'd like to experiment with the demo yourself then you can either download a [release](https://github.com/Elenterius/Fabiko/releases) 
+If you'd like to experiment with the demo yourself then you can either download
+a [release](https://github.com/Elenterius/Fabiko/releases)
 or you can use git to clone the repository and run/build/install the application via **gradle**.
 
 ### Requirements
@@ -28,24 +31,21 @@ scripts inside the `/Fabiko-Demo/bin` folder.
 
 ### Controls
 
-In 2D mode, clicking or holding the left mouse button (LMB) updates the target location to be at the location of the
-cursor.
-
-In 3D mode holding the LMB and moving the mouse allows you to look around.
+Holding the LMB and moving the mouse allows you to look around.
 
 The keyboard controls used in the demo are listed below:
 
-| Input      | Action                                            |
-|------------|---------------------------------------------------|
-| ↑, ↓       | Toggle 2D/3D mode                                 |
-| ←, →       | Previous/Next demo                                |
-| C          | Toggle drawing constraints                        |
-| X          | Toggle drawing axes (3D)                          |
-| W, A, S, D | Move camera forward/back/left/right (3D)          |
-| P          | Toggle orthographic / perspective projection (3D) |
-| F          | Toggle fixed-base mode                            |
-| R          | Rotate base locations (3D)                        |
-| M          | Toggle drawing models (3D)                        |
-| L          | Toggle drawing lines                              |
-| SPACE      | Toggle pausing moving target (3D)                 |
-| Esc        | Exit demo                                         |
+| Input      | Action                                       |
+|------------|----------------------------------------------|
+| ↑, ↓       | n/a                                          |
+| ←, →       | Previous/Next demo                           |
+| C          | Toggle drawing constraints                   |
+| X          | Toggle drawing axes                          |
+| W, A, S, D | Move camera forward/back/left/right          |
+| P          | Toggle orthographic / perspective projection |
+| F          | Toggle fixed-base mode                       |
+| R          | Rotate base locations                        |
+| M          | Toggle drawing models                        |
+| L          | Toggle drawing lines                         |
+| SPACE      | Toggle pausing moving target                 |
+| Esc        | Exit demo                                    |
