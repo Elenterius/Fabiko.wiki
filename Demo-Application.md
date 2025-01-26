@@ -37,15 +37,17 @@ The keyboard controls used in the demo are listed below:
 
 | Input      | Action                                       |
 |------------|----------------------------------------------|
-| ↑, ↓       | n/a                                          |
+| Esc        | Exit demo                                    |
 | ←, →       | Previous/Next demo                           |
-| C          | Toggle drawing constraints                   |
-| X          | Toggle drawing axes                          |
+| ENTER      | Toggle pausing moving target                 |
+| ↑, ↓       | n/a                                          |
 | W, A, S, D | Move camera forward/back/left/right          |
+| SPACE      | Move camera up                               |
+| LEFT SHIFT | Move camera down                             |
 | P          | Toggle orthographic / perspective projection |
 | F          | Toggle fixed-base mode                       |
 | R          | Rotate base locations                        |
+| C          | Toggle drawing constraints                   |
+| X          | Toggle drawing axes                          |
 | M          | Toggle drawing models                        |
 | L          | Toggle drawing lines                         |
-| SPACE      | Toggle pausing moving target                 |
-| Esc        | Exit demo                                    |
